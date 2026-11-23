@@ -1,0 +1,9 @@
+*{
+	background-color: Sage;
+}
+.list{
+	display:flex;
+	font-family: arial;
+	font-size: 3rem;
+	gap: 5rem;
+}
